@@ -1,0 +1,5 @@
+{
+  "name": "Dynamic Restaurant Template",
+  "description": "A dynamic, Apple-style flat design landing page for restaurants based on URL parameters.",
+  "requestFramePermissions": []
+}
